@@ -4,7 +4,8 @@ Encoders can be found in `\BeHappy\encoders\` folder. There exist encoders which
 
 ## QAAC
 QAAC needs runtime files from _iTunes/Quicktime._ There are two ways to get them:  
-- install iTunes or Quicktime software on your system (not recommended until you have Apple hardware in use)  
+- install iTunes or Quicktime software on your system (not recommended until you have Apple hardware in use)
+  - afterwards rename `\BeHappy\encoders\qaac\_qaac.exe` to `\BeHappy\encoders\qaac\qaac.exe`
 
 **_or:_**  
 
